@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mariam Mohammed — Personal Website</title>
+  <meta name="description" content="Portfolio and contact page for Mariam Mohammed" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/profile.jpg" alt="Profile" class="avatar" />
+        <div>
+          <h1 id="site-name">Mariam Mohammed</h1>
+        </div>
+      </div>
+      <nav class="nav">
+        <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Hello — I'm <span class="accent">Mariam Mohammed</span></h2>
+        <p class="lead">I am a student of the University of Professional Studies. I am 20 years old and I live in Ashaiman, Atadeka.</p>
+        <p class="cta-row">
+          <a class="btn primary" href="#projects">Projects</a>
+          <a class="btn ghost" href="#contact">Contact</a>
+        </p>
+
+        <p class="muted small">Prefer code? <a href="https://github.com/Mimithrasher" target="_blank" rel="noopener">github.com/Mimithrasher</a></p>
+      </div>
+
+      <aside class="hero-right">
+        <div class="card bio-card">
+          <h3>About me</h3>
+          <p>I'm Mariam Mohammed, a 20‑year‑old student at the University of Professional Studies based in Ashaiman (Atadeka). I'm learning web development and digital design, and I enjoy building practical projects that solve real problems. I'm eager to collaborate, grow my skills, and take on internships or community projects — feel free to reach out.</p>
+          <ul class="social-list">
+            <li><a href="https://github.com/Mimithrasher" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/Mimithrasher" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://twitter.com/yourhandle" target="_blank" rel="noopener">Twitter</a></li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p class="muted">Want to work together or say hi? Send a message.</p>
+
+      <form id="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="_replyto" type="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        <div class="form-row">
+          <button class="btn primary" type="submit">Send</button>
+          <small class="muted">This form is configured for Formspree — replace the action with your form ID or another endpoint.</small>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="muted">© <span id="year"></span> Mariam Mohammed — Built with simple HTML/CSS/JS · <a href="mailto:mariammohammed3064@gmail.com">mariammohammed3064@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
